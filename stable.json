@@ -1,0 +1,17 @@
+{
+    "schemaVersion":  1,
+    "product":  "easydesk 5",
+    "channel":  "stable",
+    "version":  "5.0.0",
+    "minSupportedVersion":  "5.0.0",
+    "publishedAtUtc":  "2026-12-29T04:47:56Z",
+    "downloadUrl":  "https://github.com/Nawafre/EasyDesk/releases/download/v5.0.0-stable/EasyDesk-5.0.0-stable-x64.exe",
+    "fileName":  "EasyDesk-5.0.0-stable-x64.exe",
+    "fileSize":  6346752,
+    "sha256":  "cb81da387558f1c522b7815aac2c7b965394c75662ab08ffbd67b0cad214f9fe",
+    "releaseNotesEn":  "First stable release with 115 widget designs, separate app bars and signed updates.",
+    "releaseNotesAr":  "الإصدار المستقر الأول مع 115 تصميم ويدجت وأشرطة مستقلة وتحديثات موقعة.",
+    "signatureAlgorithm":  "RSA-SHA256",
+    "keyId":  "easydesk-5-v1",
+    "signature":  "qP+2+jizA4wbmq3DeKizqPCXMiEECzB7I/IF7kzOOJz/M+U/j59C5eT6bM4lfe57POc6xqLeTsyokRhMlzHo3mu2g2nOMl43IpTasxfOA58c3o055XS7DkTVxe+Y2bXAiU3BQYRgRU7j7D9VlKr3gmh3/yZEzu3Tfz6KxWwpTUVCFPK7G4APfIJHbTAQgkxHHecYdVpgAJQR4vF2MZundK3fWOZdVYlDl/oVJT4EEmrlZvpoQEN17RkC/oAPx5IvCERzShAPQ+Qcd59HS7R206rMCUcXvQ8zYSYce46NrsWBCw3GdjrTjqeBz5odKja03LhFAR8edFZWq+zqqg0J0fH4u2W4xfkw+zURM9z3p5v68mdP2Cj9o8wMjaVni2rSs4xrJpw1ptM5hTy8XxCqGagLxlYQHE4JM0os8kamGN2yLRvtZjkWONwUMl0/JYU0xKFaU44IBvae+7rBiW9f2ZWiFEJmO2+n7Xrrxea4jzgMcGRo2Pl6BBbjKcNf07VP"
+}
