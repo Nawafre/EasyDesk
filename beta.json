@@ -1,1 +1,17 @@
-{"schemaVersion":1,"product":"easydesk 5","channel":"beta","version":"5.0.0","minSupportedVersion":"5.0.0","publishedAtUtc":"2026-12-29T04:47:56Z","downloadUrl":"https://github.com/Nawafre/EasyDesk/releases/download/v5.0.0-stable/EasyDesk-5.0.0-stable-x64.exe","fileName":"EasyDesk-5.0.0-stable-x64.exe","fileSize":6346752,"sha256":"cb81da387558f1c522b7815aac2c7b965394c75662ab08ffbd67b0cad214f9fe","releaseNotesEn":"The Beta channel currently offers the stable 5.0.0 release.","releaseNotesAr":"القناة التجريبية تعرض حاليًا الإصدار المستقر 5.0.0.","signatureAlgorithm":"RSA-SHA256","keyId":"easydesk-5-v1","signature":"HNtFqCKbwok8p6kuc8Jj+8YcIDP6mmD3dVFfp8Wax7em4sbF/5dfJxKci4DEbVm+ukVoa+2UPB9YDhiMAiXQRaber88zOnYfyCXzvbi/0kVa+RiCVkEAltB92Zi7gEQGdI63DYU1fgZ8M1zEG+i8M2MJ9QdHcm6BstxTiZQAUG1C37uPvdYakPrEu/JXByhW97gcjwtgILy98HLnWar+vxHsQeGRerFmekSh0D4iKb6I3BvyTd/nkLfOQw5O8KbYCBxxMnR43vwi+C9YRXKv1N9KCy21cwTLKweK9X5lj4KSow1mLUzkJ5/6hckxbpDsLepgtbXkFJClsuowGGjzQwAEzXvtbT74wNS3SCRiOdy5Q7MKBe6b6QVFCB+Gp4Ha2/3JoLsbCEh8ZIQRCKpNpf/J7w+2caG6oRL5opUx5/fhqj5Yw3yFidmOWGuWrT2JC8DOT6dO9Qr24dUbfpyX6K4OdIIMrYo/9n410hbNwdbJD6zRMDZkqBV1428Y3Sdq"}
+{
+    "schemaVersion":  1,
+    "product":  "easydesk 5",
+    "channel":  "beta",
+    "version":  "5.0.1",
+    "minSupportedVersion":  "5.0.0",
+    "publishedAtUtc":  "2026-12-29T13:39:28Z",
+    "downloadUrl":  "https://github.com/Nawafre/EasyDesk/releases/download/v5.0.1-stable/EasyDesk-5.0.1-stable-x64.exe",
+    "fileName":  "EasyDesk-5.0.1-stable-x64.exe",
+    "fileSize":  6355968,
+    "sha256":  "b47c626b58ea84859c05039b82e477a85735682b5feb5931afc53473bc460af9",
+    "releaseNotesEn":  "Improved update recovery, multi-display placement and glass widget corners. Widget edits now preserve unsaved bar drafts. Added world clock and date location controls, localized weather labels and per-widget usage privacy.",
+    "releaseNotesAr":  "تحسين استعادة التحديثات ومواقع الويدجت على الشاشات وحواف الزجاج. فصل تعديلات الويدجت عن مسودات الأشرطة وإضافة خيارات الساعة العالمية ومدن التاريخ وتعريب الطقس وتحسين خصوصية سجل الاستخدام.",
+    "signatureAlgorithm":  "RSA-SHA256",
+    "keyId":  "easydesk-5-v1",
+    "signature":  "jBYxiGcxGnQc0AxlwJcco2PF/8EFCFjTH3zO+2zDxyygeRZL2UQEWEa3px5sJYxwakQfnshB8zAc4BLZoeIUvrQNDoqohgFeRgf2xuQF4AWMwxaPnoXHCUDBiN+vlPpwg2ySBhtam+0HO9dePdEqM+dYeacqBDUQkbSf16l5MGBsqvC+69GW7CF/3IaRwrVN1Yq6XChmZPBElDC7yFzTjfPYHG+6D7JlifLziYopCuPMhuLpuNlloZ2RflqZW99ZkEMPnGc9ZZEobYwZT/3ZysKwo8kymnKcKKQn6C/jhJ4yHqfNYkA1P1ha21zCdTlORI2o5rvgjcbR1YcLo6XZHAm0MYFVoYa+78La3jUQTi35pZboKo5/G6MBo4TWH7HQlBxXQlYiudmx4phF3zTqKonvmyVOGzdL3bmxB08J7ubnQ0YGDH6xU/Nn0WoMS/319o7NmrdKFVjVLFhlTQkRsrhddxWSqjA9uHRDag/w0oLhgipHt4G92fP6uhO7m5v8"
+}
